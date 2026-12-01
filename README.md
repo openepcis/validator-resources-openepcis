@@ -77,6 +77,7 @@ SHACL type and nothing else. Hosting does not imply endorsement by the publisher
 
 - BatteryPass-Ready consortium (GEFEG); schemas derived by OpenEPCIS, BatteryPass-Ready upload format 1.3 (derived from the live GEFEG validator) 1.3 (retrieved 2026-06-17, SHA-256 per file, https://batterypass-ready.gefeg.com/automation-console/api/ValidateJSON (live required-sets, probed)), licence https://creativecommons.org/licenses/by/4.0/
 - BatteryPass-Ready consortium (GEFEG), BatteryPass-Ready data model 2.0.1 (commit 64761a79, https://git.gefeg.com/bp/BatteryPassDataModel), licence https://creativecommons.org/licenses/by/4.0/
+- BatteryPass-Ready consortium (GEFEG), BatteryPass-Ready data model 3.0.0 (commit 7eca232b, https://git.gefeg.com/bp/BatteryPassDataModel), licence https://creativecommons.org/licenses/by/4.0/
 - Battery Pass Consortium, Battery Pass Consortium data model (SAMM) 1.2 (commit 7f409181, https://github.com/batterypass/BatteryPassDataModel), licence https://creativecommons.org/licenses/by/4.0/
 - Catena-X (Eclipse Tractus-X), Catena-X battery pass aspect model (SAMM) 6.1.0 (commit 46b4def7, https://github.com/eclipse-tractusx/sldt-semantic-models), licence https://creativecommons.org/licenses/by/4.0/
 - CIRPASS-2, CIRPASS-2 Battery 0.3.0 (draft release) (commit c8e58474, https://github.com/CIRPASS-2/ontologies-battery), licence https://www.apache.org/licenses/LICENSE-2.0
@@ -133,7 +134,7 @@ where the shapes are derived from the module ontologies and verified against the
 same `isaitb/shacl-validator` image the Test Bed runs, over every reference
 passport the project publishes and a deliberately broken variant of each.
 
-Synced from openepcis-dpp-ready 0.17.0 (`2db65348`) with
+Synced from openepcis-dpp-ready 0.17.1 (`edb89e97`) with
 `pnpm run publish:validator-resources`. An edit made directly here is
 overwritten by the next sync — please raise issues and pull requests against
 [openepcis-dpp-ready](https://github.com/openepcis/openepcis-dpp-ready) instead.
