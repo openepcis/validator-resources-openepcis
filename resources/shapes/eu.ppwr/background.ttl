@@ -22,8 +22,8 @@
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-10-31"^^xsd:date;
     dcterms:modified "2026-10-31"^^xsd:date;
-    owl:versionInfo "0.17.2";
-    owl:versionIRI <https://ref.openepcis.org/extensions/common/assessment/0.17.2>;
+    owl:versionInfo "0.17.3";
+    owl:versionIRI <https://ref.openepcis.org/extensions/common/assessment/0.17.3>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "oea";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/common/assessment/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, <https://www.iso.org/standard/66912.html>, <https://cirpass-2.github.io/ontologies-docs/>.
@@ -646,8 +646,8 @@ _:b10 rdf:first <https://ref.openepcis.org/extensions/common/assessment/GreaterT
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2024-01-15"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.17.2";
-    owl:versionIRI <https://ref.openepcis.org/extensions/common/core/0.17.2>;
+    owl:versionInfo "0.17.3";
+    owl:versionIRI <https://ref.openepcis.org/extensions/common/core/0.17.3>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "oec";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/common/core/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, <https://ref.gs1.org/voc/>, gs1:CertificationDetails, gs1:WarrantyPromise, <https://ref.gs1.org/standards/epcis/>, <https://ref.gs1.org/standards/>, <https://gs1.eu/wp-content/uploads/2025/02/GDSN-Implementation-Guideline-for-exchanging-Carbon-Footprint-Data-3.pdf>, <https://untp.unece.org/docs/specification/>;
@@ -2317,6 +2317,16 @@ oec:previousPassportVersion a owl:DatatypeProperty;
     skos:note "Supports the EN 18221 requirement that previous versions remain available."@en;
     skos:exactMatch <http://www.w3.org/ns/adms#prev>, <https://w3id.org/eudpp#linkToPreviousDPP>;
     rdfs:range xsd:anyURI.
+oec:uniqueProductIdentifier a owl:DatatypeProperty;
+    rdfs:seeAlso gs1:productID;
+    rdfs:label "Unique Product Identifier"@en;
+    rdfs:comment "The unique product identifier the passport is about (EN 18223 'uniqueProductIdentifier', formatted per EN 18219): in EPCIS4DPP the product's GS1 Digital Link, whose Application Identifiers fix the passport's granularity (01 model, 01+10 batch, 01+21 item). A URI like oec:passportIdentifier; the contexts write it as an IRI reference."@en;
+    rdfs:isDefinedBy <https://ref.openepcis.org/extensions/common/core/>;
+    dcterms:source "EN 18223:2026, 4.1.2.1; EN 18219:2026 (CEN/CENELEC JTC 24)";
+    skos:note "Not gs1:productID: that is a literal additional identifier beside the GTIN (GS1 Web Vocabulary), while EN 18223 names the primary identifier, which a GS1 Digital Link carries as an IRI."@en;
+    skos:exactMatch <https://repository.product-passport.ec.europa.eu/core/vocabs/core-vocabulary#uniqueProductIdentifier>, <https://ref.openepcis.org/vocab/batterypass-ready/2.0.1#uniqueProductIdentifier>;
+    rdfs:range xsd:anyURI;
+    rdfs:domain oec:DigitalProductPassport.
 oec:dppSchemaVersion a owl:DatatypeProperty;
     rdfs:seeAlso <https://w3id.org/eudpp#dppSchemaVersion>;
     rdfs:label "DPP Schema Version"@en;
@@ -3512,8 +3522,8 @@ oec:hasLifecycleStage a owl:ObjectProperty;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-05-01"^^xsd:date;
     dcterms:modified "2026-08-12"^^xsd:date;
-    owl:versionInfo "0.17.2";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/ppwr/0.17.2>;
+    owl:versionInfo "0.17.3";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/ppwr/0.17.3>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "euppwr";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/ppwr/";
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0040>.
