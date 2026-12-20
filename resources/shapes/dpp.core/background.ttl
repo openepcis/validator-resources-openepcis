@@ -22,8 +22,8 @@
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-10-31"^^xsd:date;
     dcterms:modified "2026-10-31"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/common/assessment/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/common/assessment/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "oea";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/common/assessment/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, <https://www.iso.org/standard/66912.html>, <https://cirpass-2.github.io/ontologies-docs/>.
@@ -646,8 +646,8 @@ _:b10 rdf:first <https://ref.openepcis.org/extensions/common/assessment/GreaterT
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2024-01-15"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/common/core/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/common/core/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "oec";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/common/core/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, <https://ref.gs1.org/voc/>, gs1:CertificationDetails, gs1:WarrantyPromise, <https://ref.gs1.org/standards/epcis/>, <https://ref.gs1.org/standards/>, <https://gs1.eu/wp-content/uploads/2025/02/GDSN-Implementation-Guideline-for-exchanging-Carbon-Footprint-Data-3.pdf>, <https://untp.unece.org/docs/specification/>;
@@ -3522,8 +3522,8 @@ oec:hasLifecycleStage a owl:ObjectProperty;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2024-01-15"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/battery/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/battery/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "eubat";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/battery/";
     rdfs:seeAlso gs1:CertificationDetails, <https://ref.gs1.org/standards/epcis/>, <https://ref.gs1.org/standards/>, gs1:RegulationTypeCode-BATTERY_DIRECTIVE, <https://github.com/batterypass/BatteryPassDataModel>, <https://gs1.eu/wp-content/uploads/2024/10/Identification-and-labelling-of-industrial-and-electrical-vehicle-batteries-1.pdf>.
@@ -6369,8 +6369,8 @@ _:b193 rdf:first <https://ref.openepcis.org/extensions/eu/battery/AuthoritiesOnl
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-05-01"^^xsd:date;
     dcterms:modified "2026-06-23"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/cpr/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/cpr/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "eucpr";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/cpr/";
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R3110>.
@@ -6693,8 +6693,8 @@ _:b216 rdf:first <https://ref.openepcis.org/extensions/eu/cpr/System4>;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-03-12"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/detergent/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/detergent/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "eudet";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/detergent/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R0405>.
@@ -7214,8 +7214,8 @@ _:b251 a gs1:QuantitativeValue;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2025-02-02"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/electronics/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/electronics/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "euelec";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/electronics/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, <https://ref.gs1.org/voc/>, gs1:CertificationDetails, <https://ref.gs1.org/standards/epcis/>, <https://ref.gs1.org/standards/>, <https://untp.unece.org/docs/specification/>, <https://www.ecologie.gouv.fr/indice-reparabilite>.
@@ -8471,8 +8471,8 @@ _:b304 rdf:first <https://ref.openepcis.org/extensions/eu/electronics/NotReplace
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2025-02-02"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/eudr/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/eudr/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "eudr";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/eudr/";
     rdfs:seeAlso <https://ref.gs1.org/standards/eudr/>, <https://github.com/gs1/EUDR-tool>, <https://www.gs1-germany.de/branchen-themen/nachhaltigkeit/eu-deforestation-regulation-eudr/>, <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1115>.
@@ -9002,8 +9002,8 @@ _:b328 rdf:first <https://ref.openepcis.org/extensions/eu/eudr/TemporaryExemptio
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-06-23"^^xsd:date;
     dcterms:modified "2026-06-23"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/iron-steel/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/iron-steel/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "eusteel";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/iron-steel/";
     dcterms:source <https://eur-lex.europa.eu/eli/reg/2024/1781>.
@@ -9305,8 +9305,8 @@ _:b332 rdf:first <https://ref.openepcis.org/extensions/eu/iron-steel/OtherRoute>
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-05-01"^^xsd:date;
     dcterms:modified "2026-08-12"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/ppwr/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/ppwr/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "euppwr";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/ppwr/";
     dcterms:source <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0040>.
@@ -9509,8 +9509,8 @@ _:b341 rdf:first <https://ref.openepcis.org/extensions/eu/ppwr/UnionWideSystem>;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2025-02-02"^^xsd:date;
     dcterms:modified "2026-06-23"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/eu/textile/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/eu/textile/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "eutex";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/eu/textile/";
     rdfs:seeAlso <https://eur-lex.europa.eu/eli/reg/2024/1781>, gs1:CertificationDetails, <https://ref.gs1.org/standards/epcis/>, <https://ref.gs1.org/standards/>, gs1:TextileMaterialDetails, <https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022DC0141>.
@@ -11174,8 +11174,8 @@ _:b420 a gs1:QuantitativeValue;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0>;
     dcterms:created "2026-04-17"^^xsd:date;
     dcterms:modified "2026-06-19"^^xsd:date;
-    owl:versionInfo "0.18.0";
-    owl:versionIRI <https://ref.openepcis.org/extensions/us/fsma204/0.18.0>;
+    owl:versionInfo "0.19.0";
+    owl:versionIRI <https://ref.openepcis.org/extensions/us/fsma204/0.19.0>;
     <http://purl.org/vocab/vann/preferredNamespacePrefix> "usfsma";
     <http://purl.org/vocab/vann/preferredNamespaceUri> "https://ref.openepcis.org/extensions/us/fsma204/";
     rdfs:seeAlso <https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods>, <https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-S>.
